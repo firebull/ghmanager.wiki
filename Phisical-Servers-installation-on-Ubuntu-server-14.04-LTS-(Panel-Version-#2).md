@@ -2,7 +2,7 @@
 
 # Software installation
 
-    sudo apt-get install python-software-properties python g++ make
+    sudo apt-get install git python-software-properties python g++ make
     sudo apt-get install nodejs npm
     ln -s /usr/bin/nodejs /usr/bin/node
     sudo npm -g install sails
